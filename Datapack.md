@@ -44,18 +44,14 @@ Contains multiple items. If this were the `max_stack_size_64.json`, it would mak
 }
 ```
 ## Supported Numbers
-Currently, only powers of two are supported. That is, `1`, `2`, `4`, `8`, `16`, `32`, `64`, `128`, `256`, `512`, `1024`, and `2048`. 
+Currently, all numbers betwixt `1` and `2048` inclusive have been implemented. That's right, now you too can have all your diamonds stack to [1837](https://stackoverflow.com/questions/78746225/best-data-structure-for-storing-2048-minecraft-itemtags)
 
-Research is being done into supporting every number between `1` and `2048`, but I'm not a clever person; so that will probably take a long time. 
-
-If you've need of a specific, unsupported number, adding support is straight foward: see Modifying.
-
-If you're cleverer than me, please feel free to try and implement a solution and make a pull request. It will be greatly appreciated, even more so if it works.
+Thank you to the QBrute of stack overflow for answering my questions and helping me with get those horrid numbers implemented.
 
 ## Notes
 
 ### Absence
-If an item is not included in any json, it will default to it's true default value.
+If an item is not included in any json, it will default to it's vanilla default value.
 
 ### Conflicts
-Conflicts are resolved by giving deference to the bigger number. That is, if an item is included in multiple stack-size.jsons, the mod will only apply the tag reprenting the largest stack. For example, if `"minecraft:dirt"` were included in both `max_stack_size_128` and `"max_stack_size_512`, dirt would stack to 512.
+Conflicts are resolved by giving deference to the bigger number. That is, if an item is included in multiple stack-size .jsons, the mod will only apply the tag reprenting the largest stack. For example, if `"minecraft:dirt"` were included in both `max_stack_size_128` and `"max_stack_size_512`, dirt would stack to 512.

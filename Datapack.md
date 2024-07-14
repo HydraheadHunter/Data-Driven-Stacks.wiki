@@ -24,7 +24,7 @@ This is empty. It will add no items to the tag.
 }
 ```
 ### Single Item .Json
-Contains a single item. If this were the `max_stack_size_4.json`, it would make that item stack to 4.
+Contains a single item. If this were the `max_stack_size_4.json`, it would make that item stack to `4`.
 ```
 {
 "values": [
@@ -33,7 +33,7 @@ Contains a single item. If this were the `max_stack_size_4.json`, it would make 
 }
 ```
 ### Multiple Item .Json
-Contains multiple items. If this were the `max_stack_size_64.json`, it would make these items all stack to 64.
+Contains multiple items. If this were the `max_stack_size_64.json`, it would make these items all stack to `64`.
 ```
 {
 "values": [
@@ -46,8 +46,16 @@ Contains multiple items. If this were the `max_stack_size_64.json`, it would mak
 ## Supported Numbers
 Currently, only powers of two are supported. That is, `1`, `2`, `4`, `8`, `16`, `32`, `64`, `128`, `256`, `512`, `1024`, and `2048`. 
 
+Research is being done into supporting every number between `1` and `2048`, but I'm not a clever person; so that will probably take a long time. 
+
+If you've need of a specific, unsupported number, adding support is straight foward: see Modifying.
+
+If you're cleverer than me, please feel free to try and implement a solution and make a pull request. It will be greatly appreciated, even more so if it works.
+
 ## Notes
+
 ### Absence
 If an item is not included in any json, it will default to it's true default value.
+
 ### Conflicts
-If an item is included in multiple jsons, the mod will only apply the tag reprenting the larger stacks. That is, if `"minecraft:dirt"` were included in both `max_stack_size_128` and `"max_stack_size_512`, dirt would stack to 512.
+Conflicts are resolved by giving deference to the bigger number. That is, if an item is included in multiple stack-size.jsons, the mod will only apply the tag reprenting the largest stack. For example, if `"minecraft:dirt"` were included in both `max_stack_size_128` and `"max_stack_size_512`, dirt would stack to 512.

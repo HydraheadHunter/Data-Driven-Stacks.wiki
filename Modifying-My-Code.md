@@ -3,7 +3,7 @@ Do whatever you want forever, but if you're gonna modify my code, here are some 
 ## Increasing the max_stack_size cap
 Why anyone would need an item to stack to more than 2048 is beyond me, but if you're eldrich like that, I've made it both straight forward and easy.
 
-In `src/main/java/hydraheadhunter.datastacks.DataDrivenStacks, change the value of `MAX_STACK_SIZE_CAP`.
+In `src/main/java/hydraheadhunter.datastacks.DataDrivenStacks`, change the value of `MAX_STACK_SIZE_CAP`.
 
 ## Adding Data Support for an individual a New Number
 

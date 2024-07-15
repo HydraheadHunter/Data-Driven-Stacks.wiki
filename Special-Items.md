@@ -7,6 +7,7 @@ Shulker boxes can be configured to have two different maximum stack sizes. One f
 Consider the following two .jsons as `max_stack_size_16.json` and `max_stack_size_64.json` respectively.
 
 ```{ "values": [ "minecraft:shulker_box" ] }```
+
 ```{ "values": [ "minecraft:shulker_box" ] }```
 
 Empty shulker boxes select from the largest value. Non-empty ones select from the smallest value. So, empty shulker boxes would stack to 64, and non-empty ones (assuming they have identical `container` contents would only stack to sixteen. To change this behavior, see [Modifying My Code # Shulker Boxes](https://github.com/HydraheadHunter/Data-Driven-Stacks/wiki/Modifying-My-Code#Shulker-Boxes)

@@ -1,15 +1,17 @@
 Some items can defined to have mult have unique, but predictable behaviors. This page documents all behaviors different than explained in [datapack](https://github.com/HydraheadHunter/Data-Driven-Stacks/wiki/Datapack).
 
 # Shulker Box
-Shulker boxes can be configured to have two different maximum stack sizes. To do so, include the shulker boxes you want to behave this way in at least two `max_stack_size_x.jsons` for some values `X` and `Y` such that `X < Y`. Empty shulkers will stack to `Y` while non empty shulkers will stack to `X`. Note that non-empty shulkers must have exactly the same contents to stack. 
+Shulker boxes can be configured to have two different maximum stack sizes. To do so, include the shulker boxes you want to behave this way in at least two `max_stack_size_x.jsons` for some values `X` and `Y` such that `X < Y`. Empty shulkers will stack to `Y` while non empty shulkers will stack to `X`.
 
 If you wish to invert this behavior, see [Modifying My Code # Shulker Boxes](https://github.com/HydraheadHunter/Data-Driven-Stacks/wiki/Modifying-My-Code#Shulker-Boxes).
 
 ## Example 
-Consider the following two .jsons as `max_stack_size_16.json` and `max_stack_size_64.json` respectively.
+If you wanted empty boxes to stack to 64, but non-empty boxes to stack to only 16. Create the following jsons:
 
+`max_stack_size_16.json`
 ```{ "values": [ "minecraft:shulker_box" ] }```
 
+`max_stack_size_64.json`
 ```{ "values": [ "minecraft:shulker_box" ] }```
 
 ## Shulker-Box Variants

@@ -54,4 +54,8 @@ Thank you to the QBrute of stack overflow for answering my questions and helping
 If an item is not included in any json, it will default to it's vanilla default value.
 
 ### Conflicts
-Conflicts are resolved by giving deference to the bigger number. That is, if an item is included in multiple stack-size .jsons, the mod will only apply the tag reprenting the largest stack. For example, if `"minecraft:dirt"` were included in both `max_stack_size_128` and `"max_stack_size_512`, dirt would stack to 512.
+Unless it is [an exception](https://github.com/HydraheadHunter/Data-Driven-Stacks/wiki/Circumstancially-Different-Stack-Sizes), all items can only have one max_stack_size. Conflicts are settle by giving deference to the largest number. That is, if an item is included in multiple stack-size .jsons, the mod will only apply the tag reprenting the largest stack. For example, if `"minecraft:dirt"` were included in both `max_stack_size_128` and `"max_stack_size_512`, dirt would stack to 512.
+
+In the case of items being exceptions, deference is given to inclusion.
+
+In the case of items which are exceptions (and therefore have two stacksizes, deference is given to both the largest stack size and the smallest stack size. That is, if dirt has two stack sizes and is included in `max_stack_size_1` `"max_stack_size_16` `max_stack_size_64` and `"max_stack_size_128`, it will stack to `1` in the smaller case and `128` in the larger case.

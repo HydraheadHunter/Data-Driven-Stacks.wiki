@@ -66,7 +66,7 @@ To have totems of undying stack to 4 in chests but only 1 in player iventories, 
 ```{ "values":[ "minecraft:dirt"]} ```
 
 # Notes
-FOR ANY GIVEN ITEM, THAT ITEM CAN ONLY HAVE ONE `X` AND ONE `Y` VALUE. 
+FOR ANY GIVEN ITEM, THAT ITEM CAN ONLY HAVE ONE `X` AND ONE `Y` VALUE. Circumstancially Different Stack Sizes are only really designed with independent use in mind, and I'm not entirely sure how it shakes out if you include something in both `villagers_stack_more` and `players_stack_less` just as an example.
 
 
 

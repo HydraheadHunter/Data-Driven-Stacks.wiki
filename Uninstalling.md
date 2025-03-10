@@ -21,4 +21,4 @@ I know you didn't do it the first time I said it, so I'm saying it again. Seriou
 Uninstall the mod.
 
 ## Check for instability
-Once you've uninstalled the mod, you'll need to check for instability in your world. Go to places in your world that have items. See if the game crashes. If it does, reinstall the mod, check those locations for the offending stacks, correct them, refresh your backup, and uninstall the mod again and continue your stability check.
+Once you've uninstalled the mod, you'll need to check for instability in your world. Go to places in your world that have items. See if the game crashes; it shouldn't, the invalid stack error isn't supposed to cause crashes. But, if it does, reinstall the mod, check those locations for the offending stacks, correct them, refresh your backup, and uninstall the mod again and continue your stability check.

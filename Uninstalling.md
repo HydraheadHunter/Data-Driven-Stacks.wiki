@@ -1,6 +1,8 @@
 Data Driven Stacks changes a part of the code to do with stack validation to allow for larger stacks. Uninstalling it is perfectly safe if you never created any stacks larger than the vanilla `max_stack_size` cap of `99`. If you have created stacks of 100+ items, there are some prepatory steps you can follow to safely uninstall DDS.
 
-If you do not follow these steps, it will result in **the loss of all but 1 item from all item stacks sized 100+**, as the game resolves this particular validation failure by defaulting the stack size to 1. If you don't want to lose upwards of 99 items per over-sized stack, uninstall the mod safely.
+If you do not follow these steps, it will result in **the loss of all but 1 item from all item stacks sized 100+**, as the game resolves the validation failure having too large a stack size creates by re-defaulting the stack's size to 1. 
+
+There is nothing I can do to change this behavior: if you don't want to lose upwards of 99 items per over-sized stack, follow the steps below to uninstall the mod safely.
 
 # Pre-uninstall Steps
 ## Make a back up of your world.

@@ -17,7 +17,7 @@ Doing so manually or using commands, reduce the stack-size of every item stack i
 ## Make another back up of your world.
 I know you didn't do it the first time I said it, so I'm saying it again. Seriously, do it. _**MAKE A BACK UP.**_
 
-## Uninstall the mod
+# Uninstall the mod
 Uninstall the mod.
 
 ## Check for instability

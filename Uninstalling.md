@@ -1,4 +1,6 @@
-Data Driven Stacks changes a part of the code to do with stack validation to allow for larger stacks. Uninstalling it is perfectly safe if you never created any stacks larger than the vanilla `max_stack_size` cap of `99` but if you have there are some prepatory steps you'll need to complete to uninstall safely.
+Data Driven Stacks changes a part of the code to do with stack validation to allow for larger stacks. Uninstalling it is perfectly safe if you never created any stacks larger than the vanilla `max_stack_size` cap of `99`. If you have created stacks of 100+ items, there are some prepatory steps you can follow to safely uninstall DDS.
+
+If you do not follow these steps, it will result in **the loss of all but 1 item from all item stacks sized 100+**, as the game resolves this particular validation failure by defaulting the stack size to 1. If you don't want to lose upwards of 99 items per over-sized stack, uninstall the mod safely.
 
 # Pre-uninstall Steps
 ## Make a back up of your world.
@@ -8,7 +10,7 @@ Do it. Seriously.
 Remove all items from `max_stack_size_[100+].jsons`. Put all items removed this way into the `max_stack_size_99_.json`. When you've done that, reload your datapacks
 
 ## Find every stack with 100+ items in it and reduced it to 99.
-Doing so manually or using commands, reduce the stack-size of every item stack in every chest, barrel, shulker_box, shulker_box item, hopper, dropper, dispensor, crafter, furance, decorative pot, villager inventory, player inventory, ender chest, and item entity.
+Doing so manually or using commands, reduce the stack-size of every item stack in every chest, barrel, shulker_box, shulker_box item, hopper, dropper, dispensor, crafter, furance, decorative pot, villager inventory, player inventory, ender chest, item entity, and so-on.
 
 ## Make another back up of your world.
 I know you didn't do it the first time I said it, so I'm saying it again. Seriously, do it. _**MAKE A BACK UP.**_

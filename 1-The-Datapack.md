@@ -15,18 +15,18 @@ Currently, DDS packs have two mod-specific directories:
 All tags which control the `max_stack_size` component follow the naming convention: 
 * `max_stack_size_N.json` where N is the desired maximum stack size.
 ### Control Tags
-This mod currently has four time tags which control special behavior:
+This mod currently has four tags which control special behavior:
 * `Villagers_stack_more.json`: Items in this tag will form larger stacks when picked up by villagers compared to any other inventory.
 * `Villagers_stack_less.json`: Items in this tag will form smaller stacks when picked up by villagers compared to any other inventory. 
 * `Players_stack_more.json`  : Item in this tag will form larger stacks when held in a player's inventory.
 * `Players_stack_less.json`  : Item in this tag will form smaller stacks when held in a player's inventory.
 
-For these tags to work, an item must also be listed in at least two different max_stack_size tags. The mod will select the largest and smallest tag for each item as appropriate.
+Items tagged with these control tags differencially select the largest max_stack_size they are tagged with or the smallest max_stack_size they are tagged with, depending on what kind of inventory that item is in. To see an appreciable effect, items must be tagged with both the control tag and two different max_stack_size tags.
  
-Note, while these tags are fully functional, in that they do not cause the duplication or loss of items, they are relatively prone to visual hiccups.
+These tags are fully functional, in that they do not cause the duplication or loss of items. They are buggy in that they are prone to client-side visual hiccuppin'.
 
 ## The .Json format
-The `max_stack_size.json`, like most minecraft tags, is a single element with a list of values. Below are some examples.
+The `max_stack_size.json`, like most minecraft tags, is a single json element containing a list of values. Below are some examples.
 
 #### No Items
 This json is empty. It will add no items to its respective tag.
@@ -36,7 +36,7 @@ This json is empty. It will add no items to its respective tag.
 ]
 }
 ```
-### Single Item
+### An Item
 Contains a single item. If this were the `max_stack_size_4` json, it would make that item stack to `4`.
 ```
 {
@@ -56,8 +56,8 @@ Contains multiple items. If this were the `max_stack_size_64` json, it would mak
 ]
 }
 ```
-### Differencial Item Stack Sizes
-These three jsons contain the same items, if they were the `villager_stacks_less`, `max_stack_size_16`, and `max_stack_size_128` .jsons, they would make wheat seeds stack to 16 when held by villagers (resulting in villagers holding a total of at most 80 wheat seeds), and 128 everywhere else, including the player's inventory and chests. Adding more items to **ALL THREE** tags would result in those items also exhibiting this behavior.
+### An Item Stacking to A Smaller Size When Held by a Villager
+These three jsons contain the same items. If they were the `villager_stacks_less`, `max_stack_size_16`, and `max_stack_size_128` .jsons, they would make wheat seeds stack to 16 when held by villagers, and to 128 in any other circumstance. Adding more items to **ALL THREE** tags would result in those items also exhibiting this behavior.
 ```
 {
 "values": [
@@ -85,7 +85,7 @@ These three jsons contain the same items, if they were the `villager_stacks_less
 Currently, all numbers betwixt `1` and `2048` inclusive have been exhaustively implemented. That's right, now you too can have all your diamonds stack to [1837](https://stackoverflow.com/questions/78746225/best-data-structure-for-storing-2048-minecraft-itemtags) Thank you to the QBrute of stack overflow for answering my questions and helping me with getting all the horridly weird numbers implemented.
 
 ### Larger numbers
-It is very easy to implement numbers larger than 2048. I will NOT be doing this as 2048 is already 4 times larger than I think sensible. If you really want bigger numbers, I've provided a guide under [Modifying My Code](https://github.com/HydraheadHunter/Data-Driven-Stacks/wiki/Modifying-My-Code) to help you do so.
+It is very easy to implement numbers larger than 2048. I will NOT be doing this as 2048 is already 4 times larger than I think sensible. If you really want bigger numbers, I've provided a guide under [Modifying My Code](https://github.com/HydraheadHunter/Data-Driven-Stacks/wiki/Modifying-My-Code) to help you do so. It assumes you already have a passing familarity with modding minecraft, but is no better time to learn yeah?
 
 ### Zero
 A planned feature of this mod is the ability to disappear all items of a specific type forever by putting them in a max_stack_size_0 tag. This behavior has currently **NOT BEEN IMPLEMENTED**.

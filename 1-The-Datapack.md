@@ -1,6 +1,6 @@
 The most recent version of this mod uses datapack format 61, compatable with 1.21.4.
 
-# Mod-specific Datapack Structure
+# Structure
 
 ## Namespace
 This mod uses the `data_stacks` namespace.

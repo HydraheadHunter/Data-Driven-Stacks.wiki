@@ -16,12 +16,12 @@ All tags which control the `max_stack_size` component follow the naming conventi
 * `max_stack_size_N.json` where N is the desired maximum stack size.
 ### Control Tags
 This mod currently has four tags which control special behavior:
-* `Villagers_stack_more.json`: Items in this tag will form larger stacks when picked up by villagers compared to any other inventory.
-* `Villagers_stack_less.json`: Items in this tag will form smaller stacks when picked up by villagers compared to any other inventory. 
-* `Players_stack_more.json`  : Item in this tag will form larger stacks when held in a player's inventory.
-* `Players_stack_less.json`  : Item in this tag will form smaller stacks when held in a player's inventory.
+* `Villagers_stack_more.json`
+* `Villagers_stack_less.json`
+* `Players_stack_more.json` 
+* `Players_stack_less.json`
 
-Items tagged with these control tags differencially select the largest max_stack_size they are tagged with or the smallest max_stack_size they are tagged with, depending on what kind of inventory that item is in. To see an appreciable effect, items must be tagged with both the control tag and two different max_stack_size tags.
+Items tagged with these control tags will be able to stack to two different sizes. See [Special Behavior: Multiple Sizes](https://github.com/HydraheadHunter/Data-Driven-Stacks/wiki/2-Special-Behavior:-Multiple-Sizes) for more indepth information
  
 These tags are fully functional, in that they do not cause the duplication or loss of items. They are buggy in that they are prone to client-side visual hiccuppin'.
 
@@ -93,18 +93,19 @@ A planned feature of this mod is the ability to disappear all items of a specifi
 # Additional Information
 
 ## Default Minecraft Behavior
-An item not included in any max_stack_size tag will default to its vanilla behavior.
+Items not tagged with any max_stack_size will default to their their vanilla behavior.
 
 ## Smaller Stacks
-An item included in a max_stack_size tag smaller than its vanilla behavior will **NOT** cause the loss of items. Newly made stacks will conform to the smaller stack size while existing stacks become, 'overloaded'.
+Tagging items with `max_stack_size`s smaller than their vanilla behavior will **NOT** cause item loss. Newly-made stacks will conform to the datapack while existing stacks will become 'overloaded' without changing count.
 
-## Changing and Removing Tags
-An item removed from a max_stack_size tag will **NOT** cause a loss of items. Newly made stacks will conform to the new or default stacksize for that item, and stacks that already exist at a larger size will become 'overloaded'.
+## Removing and Changing Tags
+Removing items for large max_stack_size tags will **NOT** cause items loss. Newly made stacks will conform to the vanilla behavior, or if tagged with another `max_stack_size` the new tag, while existing stacks larger than either case will become 'overloaded' without changing count.
 
 ## Redundant Tags
-An item included in two or more max_stack_size tags will default to using the largest max_stack_size tag it is included in. If it is also included in a control tag, it will stack to the absolute largest and absolute smallest max_stack_size it is tagged as appropriate for the control tag's behavior.
+When tagging items with two or more max stack sizes is redundent. The item will stack to the largest `max_stack_size` they are tagged with.
+In cases where items can have two different stack sizes because of a control tag (or being shulker boxes), the third and onward tag is redundant, with them stacking to the largest and smallest `max_stack_size` they are tagged with as appropriate.
 
 ## Shulker Boxes
-Shulker Boxes and their color varients are a hard-coded special case. As if they had a control tag, they stack to the largest max_stack_size they are tagged with when empty, and stack (when contents are indentical) to the smallest max_stack_size they are tagged with when not empty.
+Shulker Boxes and color varients are a hard-coded special case and act as if they were included in a control tag named, `empty_shulkers_stack_more`. See [Special Behavior: Multiple Sizes](https://github.com/HydraheadHunter/Data-Driven-Stacks/wiki/2-Special-Behavior:-Multiple-Sizes) for more information
 
 

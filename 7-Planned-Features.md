@@ -10,3 +10,7 @@ Currently, all potions, including bottled water, can only be configured to stack
 
 ## Overloaded stack search
 A feature to help world admins find and potentially replace overloaded stacks automatically.
+
+## Stackable 'non-stackable' items
+
+A current limit to my implimentation is that non-stackable items with durabilities can't be stacked.

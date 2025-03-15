@@ -106,6 +106,6 @@ Tagging items with two or more max stack sizes is redundent. The item will stack
 In cases where items are configured to have two different stack sizes, taggin three or more is redundant instead, with them stacking to the most extreme max_stack_size as appropriate.
 
 ## Shulker Boxes
-Shulker Boxes and its color varients are a hard-coded special case and act as if they were included in a control tag named, `empty_shulkers_stack_more`. See [Special Behavior: Multiple Sizes](https://github.com/HydraheadHunter/Data-Driven-Stacks/wiki/2-Special-Behavior:-Multiple-Sizes # Shulker Boxes) for more information
+Shulker Boxes and its color varients are a hard-coded special case and act as if they were included in a control tag named, `empty_shulkers_stack_more`. See [Special Behavior: Multiple Sizes](https://github.com/HydraheadHunter/Data-Driven-Stacks/wiki/2-Special-Behavior:-Multiple-Sizes#Shulker-Box) for more information
 
 

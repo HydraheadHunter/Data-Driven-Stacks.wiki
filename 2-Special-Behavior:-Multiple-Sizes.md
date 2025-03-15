@@ -1,11 +1,11 @@
 Some items can defined to have mult have unique, but predictable behaviors. This page documents all behaviors different than explained in [datapack](https://github.com/HydraheadHunter/Data-Driven-Stacks/wiki/Datapack).
 
 # Shulker Box
-Shulker boxes can be configured to have two different maximum stack sizes. To do so, include the shulker boxes you want to behave this way in at least two `max_stack_size_x.jsons` for some values `X` and `Y` such that `X < Y`. Empty shulkers will stack to `Y` while non empty shulkers will stack to `X`.
+Shulker boxes and its color variants can be configured to have two different maximum stack sizes. To do so, include shulker boxes in at least two `max_stack_size_x.jsons`.
 
-If you wish to invert this behavior, see [Modifying My Code # Shulker Boxes](https://github.com/HydraheadHunter/Data-Driven-Stacks/wiki/Modifying-My-Code#Shulker-Boxes).
+Empty Shulkers will stack to the largest max_stack_size they are tagged with, while non-empty shulkers will stack (assuming identical contents) to the smallest one. If you wish to invert this behavior, see [Modifying My Code # Shulker Boxes](https://github.com/HydraheadHunter/Data-Driven-Stacks/wiki/Modifying-My-Code#Shulker-Boxes).
 
-## Example 
+### Example 
 If you wanted empty boxes to stack to 64, but non-empty boxes to stack to only 16. Create the following jsons:
 
 `max_stack_size_16.json`
@@ -14,8 +14,8 @@ If you wanted empty boxes to stack to 64, but non-empty boxes to stack to only 1
 `max_stack_size_64.json`
 ```{ "values": [ "minecraft:shulker_box" ] }```
 
-## Shulker-Box Variants
-Note that in game the Shulker Box and each of its' colored varients are are 17 seporate `Blocks`/`BlockItem`s. They can be configured to behave differently from each other, especially on accident. All 17 must be configured, whether individually or using an shared item tag.
+## Shulker-Box Color Variants
+The shulker Box and all of its' colored varients are coded as 17 seporate `Blocks`/`BlockItem`s. They may and must be configured seporately, and it is possible to, especially on accident, configure them to behave differently from each other.
 
 # Villagers
 Items can be configured to stack to different amounts depending on whether it's in a villager or non-villager inventory. To do so, inclued the item in `control/villagers_stack_less.json` and at least two `max_stack_size_x.json`s for some values `X` and `Y` such that `X < Y`. 

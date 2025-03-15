@@ -11,21 +11,22 @@ Currently, DDS packs have two mod-specific directories:
 * `data_stacks/tags/items/control`: contains all other tags' jsons.
 
 ## Tags
-### Stack Size Tags
+### Standard Stack Size Tags
 All tags which control the `max_stack_size` component follow the naming convention: 
-* `max_stack_size_N.json` where N is the desired maximum stack size.
+* `max_stack_size_N.json` where N is the desired maximum stack size, a value between 1 and 2048.
 ### Control Tags
 This mod currently has four tags which control special behavior:
 * `Villagers_stack_more.json`
 * `Villagers_stack_less.json`
 * `Players_stack_more.json` 
 * `Players_stack_less.json`
-### Max Stack Size of Zero
-
 
 Items tagged with these control tags will be able to stack to two different sizes. See [Special Behavior: Multiple Sizes](https://github.com/HydraheadHunter/Data-Driven-Stacks/wiki/2-Special-Behavior:-Multiple-Sizes) for more in-depth information.
  
 These tags are fully functional, in that they do not cause the duplication or loss of items. They are buggy, in that they are prone to client-side visual hiccuppin'.
+
+### Max Stack Size of Zero
+This feature is intentially **dangerous**: **Do not use** half-heartedly: **Back up your world** before using it. See [below](https://github.com/HydraheadHunter/Data-Driven-Stacks/wiki/1-The-Datapack#zero) for more details.
 
 ## The .Json format
 The `max_stack_size_#.json`s, like most minecraft tags, is a single json element containing a list of values. Below are some examples.

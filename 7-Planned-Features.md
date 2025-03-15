@@ -13,4 +13,4 @@ A feature to help world admins find and potentially replace overloaded stacks au
 
 ## Stackable 'non-stackable' items
 
-A current limit to my implimentation is that non-stackable items with durabilities can't be stacked.
+A current limit to my implimentation is that non-stackable items with durabilities can't be stacked. These items have more validation checks and would require me to code special behaviors for them.
